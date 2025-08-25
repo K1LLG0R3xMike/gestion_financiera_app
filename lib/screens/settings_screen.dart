@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'bottom_navigation.dart';
 
 class SettingsScreen extends StatefulWidget {
   final bool isDarkMode;
@@ -126,6 +127,8 @@ class _SettingsScreenState extends State<SettingsScreen> {
                             value: dark,
                             onChanged: (_) => widget.onToggleDarkMode(),
                             activeColor: Colors.orange,
+                            inactiveThumbColor: Colors.grey[400],
+                            inactiveTrackColor: Colors.grey[300],
                           ),
                         ],
                       ),
@@ -357,6 +360,32 @@ class _SettingsScreenState extends State<SettingsScreen> {
             ),
           ],
         ),
+      ),
+      bottomNavigationBar: BottomNavigation(
+        currentIndex: 5,
+        onTap: (index) {
+          switch (index) {
+            case 0:
+              Navigator.pushReplacementNamed(context, '/dashboard');
+              break;
+            case 1:
+              Navigator.pushReplacementNamed(context, '/business');
+              break;
+            case 2:
+              Navigator.pushReplacementNamed(context, '/ia');
+              break;
+            case 3:
+              Navigator.pushReplacementNamed(context, '/chat');
+              break;
+            case 4:
+              Navigator.pushReplacementNamed(context, '/profile');
+              break;
+            case 5:
+              Navigator.pushReplacementNamed(context, '/settings');
+              break;
+          }
+        },
+        isDarkMode: dark,
       ),
     );
   }

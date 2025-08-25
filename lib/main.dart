@@ -4,7 +4,7 @@ import 'providers/theme_provider.dart';
 import 'screens/onboarding_screen.dart';
 import 'screens/login_screen.dart';
 import 'screens/register_screen.dart';
-import 'screens/dashboard_screen.dart';
+import 'screens/dashboard_screen.dart'; // Ensure this file exists and contains DashboardScreen
 import 'screens/business_screen.dart';
 import 'screens/products_screen.dart';
 import 'screens/ia_panel_screen.dart';

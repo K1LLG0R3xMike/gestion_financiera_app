@@ -96,9 +96,16 @@ class _ProductsScreenState extends State<ProductsScreen> {
               child: Row(
                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
                 children: [
-                  Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
+                  Row(
                     children: [
+                      SizedBox(width: 8),
+                      IconButton(
+                        icon: Icon(Icons.arrow_back, color: dark ? Colors.white : Colors.grey[900]),
+                        tooltip: 'Regresar al Dashboard',
+                        onPressed: () {
+                          Navigator.pushReplacementNamed(context, '/dashboard');
+                        },
+                      ),
                       Text(
                         'Productos',
                         style: TextStyle(
@@ -107,13 +114,7 @@ class _ProductsScreenState extends State<ProductsScreen> {
                           color: dark ? Colors.white : Colors.grey[900],
                         ),
                       ),
-                      Text(
-                        'Gestiona tu inventario',
-                        style: TextStyle(
-                          fontSize: 14,
-                          color: dark ? Colors.grey[300] : Colors.grey[600],
-                        ),
-                      ),
+                      
                     ],
                   ),
                   ElevatedButton.icon(

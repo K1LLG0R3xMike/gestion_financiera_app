@@ -42,6 +42,10 @@ class BottomNavigation extends StatelessWidget {
           icon: Icon(Icons.person),
           label: 'Perfil',
         ),
+         BottomNavigationBarItem(
+          icon: Icon(Icons.settings),
+          label: 'Configuración',
+        ),
       ],
     );
   }

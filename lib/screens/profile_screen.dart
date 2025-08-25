@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'bottom_navigation.dart';
 
 class ProfileScreen extends StatefulWidget {
   final VoidCallback onLogout;
@@ -345,6 +346,32 @@ class _ProfileScreenState extends State<ProfileScreen> {
             ),
           ],
         ),
+      ),
+      bottomNavigationBar: BottomNavigation(
+        currentIndex: 4,
+        onTap: (index) {
+          switch (index) {
+            case 0:
+              Navigator.pushReplacementNamed(context, '/dashboard');
+              break;
+            case 1:
+              Navigator.pushReplacementNamed(context, '/business');
+              break;
+            case 2:
+              Navigator.pushReplacementNamed(context, '/ia');
+              break;
+            case 3:
+              Navigator.pushReplacementNamed(context, '/chat');
+              break;
+            case 4:
+              Navigator.pushReplacementNamed(context, '/profile');
+              break;
+            case 5:
+              Navigator.pushReplacementNamed(context, '/settings');
+              break;
+          }
+        },
+        isDarkMode: dark,
       ),
     );
   }
